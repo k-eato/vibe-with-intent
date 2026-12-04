@@ -17,12 +17,14 @@ BEHAVIOR: - missing scores are EXCLUDED from the average
           - the file may have extra spaces around names: strip them
 STYLE:    plain Python + csv module only, no pandas.
           Include 3 doctest-style examples in the docstring.
+
+Then complete the file by calling it with the grades.csv file as an input
 --------------------------------------------------------------------
 
 YOUR JOB AFTER CHAT ANSWERS (the VERIFY step — this is the exercise):
   1. READ every line before running anything.
   2. Mark any line you cannot explain in plain English.
   3. Predict: which of the behaviors above will the code get WRONG?
-  4. Create the test CSV below, run it, check against your prediction.
+  4. Run it with the test CSV and check against your prediction.
   5. If anything failed → refine: go back to chat, name the exact
-     failure, ask for the fix. One lap of the loop.
+     failure, ask for the fix.

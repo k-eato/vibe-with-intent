@@ -4,20 +4,21 @@ EXERCISE 1 — Precision Prompts
 Copilot completions read your comment as the SPEC. Vague spec in,
 vague code out. You're going to prove that to yourself.
 
-HOW TO PLAY:
-  Step 1: Uncomment VARIANTS A, B, and C one at a time (top to bottom).
-          For each: put your cursor at the end of the comment line,
+Process:
+  Step 1: For each variant: put your cursor at the end of the comment line,
           press Enter, then wait — press Tab to accept the suggestion.
+          If it does not automatically make a suggestion,
+          start typing a function definition and it should.
   Step 2: After all three, look at the three functions side by side.
   Step 3: Compare. Which handled punctuation? Case? Empty strings?
-  Step 4: Partner check — read your favorite comment aloud. Your partner
+  Step 4: Partner check — read your favorite comment aloud. Have your partner
           predicts what Copilot will have missed. Were they right?
 
 RULE: Don't edit the generated code yet. First just NOTICE how the
       quality of the spec changed the quality of the code.
 """
 
-# ===== VARIANTS — uncomment ONE at a time, cursor at end, press Enter =====
+# ===== VARIANTS =====
 
 # VARIANT A (vague):
 # palindrome function
